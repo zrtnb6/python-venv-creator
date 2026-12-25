@@ -1,5 +1,7 @@
 # Python 虚拟环境创建器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 本项目提供一个用于在 Windows 系统中快速创建并自动激活 Python 虚拟环境的批处理脚本，适合开发者快速初始化项目环境
 
 ---
